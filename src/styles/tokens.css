@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #3B82F6;
+  --color-accent: #60A5FA;
+  --color-bg: #050816;
+  --color-bg-secondary: #0B1120;
+  --color-card: rgba(255, 255, 255, 0.04);
+  --color-text: #F8FAFC;
+  --color-text-muted: #94A3B8;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --glow-blue: 0 0 40px rgba(59, 130, 246, 0.12);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --font-sans: 'Geist Variable', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Geist Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+}
